@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-label="Career as a git log: PHP and HTML, WordPress themes and plugins, custom PHP CMS builds, Moodle LMS platforms, Node.js, founding 0xcloud">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/>
+      <stop offset="1" stop-color="#121a36"/>
+    </linearGradient>
+    <linearGradient id="trunk" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="999" height="399" rx="14" fill="url(#bg)" stroke="#24304f"/>
+  <text x="28" y="34" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#64748b"><tspan fill="#22c55e">❯</tspan> git log --graph --reverse career</text>
+  <text x="972" y="34" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#fbbf24">20 years · 1 branch: main</text>
+
+  <!-- trunk -->
+  <line x1="60" y1="70" x2="60" y2="362" stroke="url(#trunk)" stroke-width="3"/>
+  <!-- side branches -->
+  <path d="M60 162 C 90 162, 90 196, 120 196 V 226 C 90 226, 90 254, 60 254" fill="none" stroke="#fb923c" stroke-width="2.5" stroke-opacity="0.8"/>
+  <circle cx="120" cy="208" r="5" fill="#fb923c"/>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15">
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.4s" fill="freeze"/>
+      <circle cx="60" cy="70" r="7" fill="#0b1224" stroke="#38bdf8" stroke-width="3"/>
+      <text x="160" y="75"><tspan fill="#fbbf24">e1a0001</tspan>  <tspan fill="#e2e8f0">init: hello, web</tspan> <tspan fill="#64748b">— HTML, CSS, PHP &amp; MySQL</tspan></text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.4s" fill="freeze"/>
+      <circle cx="60" cy="116" r="7" fill="#0b1224" stroke="#38bdf8" stroke-width="3"/>
+      <text x="160" y="121"><tspan fill="#fbbf24">c0ffee2</tspan>  <tspan fill="#e2e8f0">feat: WordPress themes &amp; plugins</tspan> <tspan fill="#64748b">— many, many sites</tspan></text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.0s" dur="0.4s" fill="freeze"/>
+      <circle cx="60" cy="162" r="7" fill="#0b1224" stroke="#60a5fa" stroke-width="3"/>
+      <text x="160" y="167"><tspan fill="#fbbf24">b4d5ee3</tspan>  <tspan fill="#e2e8f0">feat: custom PHP CMS builds</tspan> <tspan fill="#64748b">— when off-the-shelf isn't enough</tspan></text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.4s" fill="freeze"/>
+      <text x="160" y="213"><tspan fill="#fbbf24">1ea4n04</tspan>  <tspan fill="#fb923c">branch(lms):</tspan> <tspan fill="#e2e8f0">Moodle LMS platforms</tspan> <tspan fill="#64748b">— courses, exams, universities</tspan></text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.8s" dur="0.4s" fill="freeze"/>
+      <circle cx="60" cy="254" r="7" fill="#0b1224" stroke="#818cf8" stroke-width="3"/>
+      <text x="160" y="259"><tspan fill="#fbbf24">m3rge05</tspan>  <tspan fill="#e2e8f0">merge: lms → main</tspan> <tspan fill="#64748b">— education tech stays in the toolbox</tspan></text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.2s" dur="0.4s" fill="freeze"/>
+      <circle cx="60" cy="300" r="7" fill="#0b1224" stroke="#4ade80" stroke-width="3"/>
+      <text x="160" y="305"><tspan fill="#fbbf24">n0de006</tspan>  <tspan fill="#e2e8f0">refactor: Node.js &amp; modern JavaScript</tspan> <tspan fill="#64748b">— same craft, new engine</tspan></text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.6s" dur="0.4s" fill="freeze"/>
+      <circle cx="60" cy="346" r="9" fill="#f472b6"/>
+      <circle cx="60" cy="346" r="9" fill="none" stroke="#f472b6"><animate attributeName="r" values="9;24" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="1.8s" repeatCount="indefinite"/></circle>
+      <text x="160" y="351"><tspan fill="#fbbf24">0xc1oud</tspan>  <tspan fill="#94a3b8">(</tspan><tspan fill="#22d3ee">HEAD</tspan><tspan fill="#94a3b8"> → main)</tspan> <tspan fill="#f9a8d4" font-weight="700">feat: launch 0xcloud.io — VPS &amp; GPU ☁</tspan></text></g>
+  </g>
+</svg>

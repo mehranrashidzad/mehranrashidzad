@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-label="Thanks for stopping by — let's build something">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#w)" fill-opacity="0.18" d="M0 70 Q125 40 250 70 T500 70 T750 70 T1000 70 V120 H0Z">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 70 Q125 40 250 70 T500 70 T750 70 T1000 70 V120 H0Z;M0 70 Q125 100 250 70 T500 70 T750 70 T1000 70 V120 H0Z;M0 70 Q125 40 250 70 T500 70 T750 70 T1000 70 V120 H0Z"/>
+  </path>
+  <path fill="url(#w)" fill-opacity="0.3" d="M0 90 Q125 110 250 90 T500 90 T750 90 T1000 90 V120 H0Z">
+    <animate attributeName="d" dur="5s" repeatCount="indefinite" values="M0 90 Q125 110 250 90 T500 90 T750 90 T1000 90 V120 H0Z;M0 90 Q125 70 250 90 T500 90 T750 90 T1000 90 V120 H0Z;M0 90 Q125 110 250 90 T500 90 T750 90 T1000 90 V120 H0Z"/>
+  </path>
+  <text x="500" y="40" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#94a3b8">thanks for stopping by <tspan fill="#a78bfa">·</tspan> let's build something <tspan fill="#f472b6">♥</tspan></text>
+</svg>

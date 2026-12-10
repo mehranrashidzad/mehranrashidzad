@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-label="Terminal: whoami — Mehran Rashidzad, founder of 0xcloud, web developer for 20 years, Estonian e-Resident: WordPress, PHP CMS, Moodle LMS, Node.js">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1326"/>
+      <stop offset="1" stop-color="#080c18"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="999" height="359" rx="14" fill="url(#bg)" stroke="#24304f"/>
+  <path d="M0.5 44V14.5a14 14 0 0 1 14-14h971a14 14 0 0 1 14 14V44z" fill="#111a33"/>
+  <line x1="0" y1="44" x2="1000" y2="44" stroke="#24304f"/>
+  <circle cx="26" cy="22" r="6.5" fill="#ff5f57"/>
+  <circle cx="48" cy="22" r="6.5" fill="#febc2e"/>
+  <circle cx="70" cy="22" r="6.5" fill="#28c840"/>
+  <text x="500" y="27" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#64748b">mehran@0xcloud: ~ — zsh</text>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#e2e8f0">
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.2s" fill="freeze"/>
+      <text x="28" y="82"><tspan fill="#22c55e">❯</tspan> <tspan fill="#22d3ee">whoami</tspan></text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.9s" dur="0.3s" fill="freeze"/>
+      <text x="28" y="108" fill="#cbd5e1">Mehran Rashidzad · founder <tspan fill="#a78bfa">0xcloud.io</tspan> · web developer for 20 years · <tspan fill="#38bdf8">Estonian e-Resident</tspan></text></g>
+
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.7s" dur="0.2s" fill="freeze"/>
+      <text x="28" y="146"><tspan fill="#22c55e">❯</tspan> <tspan fill="#22d3ee">cat</tspan> skills.txt</text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.3s" dur="0.3s" fill="freeze"/>
+      <text x="28" y="172"><tspan fill="#38bdf8">◆</tspan> WordPress &amp; PHP CMS — themes, plugins, custom builds, the works</text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.7s" dur="0.3s" fill="freeze"/>
+      <text x="28" y="196"><tspan fill="#fb923c">◆</tspan> LMS platforms on Moodle — courses, exams, learning at scale</text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.1s" dur="0.3s" fill="freeze"/>
+      <text x="28" y="220"><tspan fill="#4ade80">◆</tspan> Node.js &amp; the modern JavaScript stack — what I build with today</text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.5s" dur="0.3s" fill="freeze"/>
+      <text x="28" y="244"><tspan fill="#a78bfa">◆</tspan> VPS &amp; GPU infrastructure — <tspan fill="#f472b6">0xcloud.io</tspan>, my main project</text></g>
+
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="4.3s" dur="0.2s" fill="freeze"/>
+      <text x="28" y="282"><tspan fill="#22c55e">❯</tspan> <tspan fill="#22d3ee">uptime</tspan></text></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="4.9s" dur="0.3s" fill="freeze"/>
+      <text x="28" y="308" fill="#cbd5e1">up <tspan fill="#fbbf24">20 years</tspan>, load average: still curious, still shipping</text></g>
+
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="5.6s" dur="0.2s" fill="freeze"/>
+      <text x="28" y="340"><tspan fill="#22c55e">❯</tspan></text>
+      <rect x="46" y="326" width="10" height="18" fill="#e2e8f0"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></rect>
+    </g>
+  </g>
+</svg>

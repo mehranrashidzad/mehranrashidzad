@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="452" viewBox="0 0 1000 452" role="img" aria-label="Project rack: TrustGhost, Crypto VPS Directory, WispBuddy, Hetzner Abuse Manager, ACECR Mini LMS, English Exams">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1326"/>
+      <stop offset="1" stop-color="#070b16"/>
+    </linearGradient>
+    <linearGradient id="unit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#18223f"/>
+      <stop offset="1" stop-color="#0f1730"/>
+    </linearGradient>
+    <g id="screw"><circle r="4" fill="#0a0f1e" stroke="#334155"/><path d="M-2.5 0h5" stroke="#475569"/></g>
+  </defs>
+  <rect x="0.5" y="0.5" width="999" height="451" rx="14" fill="url(#bg)" stroke="#24304f"/>
+  <text x="28" y="34" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#64748b">// rack-01 · things I've built and run</text>
+  <text x="972" y="34" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#22c55e">6/6 units online</text>
+
+  <!-- rails -->
+  <rect x="24" y="52" width="22" height="380" rx="3" fill="#0b1224" stroke="#24304f"/>
+  <rect x="954" y="52" width="22" height="380" rx="3" fill="#0b1224" stroke="#24304f"/>
+
+  <g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+    <!-- unit template: y offset each 62 -->
+    <!-- 1 -->
+    <g transform="translate(56 56)">
+      <rect width="888" height="54" rx="6" fill="url(#unit)" stroke="#2a3a63"/>
+      <use href="#screw" x="-21" y="27"/><use href="#screw" x="909" y="27"/>
+      <circle cx="22" cy="27" r="5" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="1.1s" repeatCount="indefinite"/></circle>
+      <circle cx="38" cy="27" r="5" fill="#22d3ee"><animate attributeName="opacity" values="0.3;1;0.3" dur="0.7s" repeatCount="indefinite"/></circle>
+      <text x="62" y="25" font-size="17" font-weight="700" fill="#f1f5f9">TrustGhost</text>
+      <text x="62" y="43" font-size="13" fill="#94a3b8">Community reviews &amp; trust signals for crypto companies</text>
+      <rect x="690" y="16" width="92" height="22" rx="11" fill="#3178c6" fill-opacity="0.18" stroke="#3178c6"/>
+      <text x="736" y="32" text-anchor="middle" font-size="12" fill="#93c5fd" font-family="ui-monospace,Menlo,Consolas,monospace">TypeScript</text>
+      <g fill="#a78bfa"><rect x="800" y="18" width="6" height="18"><animate attributeName="height" values="18;6;14;18" dur="1.2s" repeatCount="indefinite"/></rect><rect x="810" y="18" width="6" height="10"><animate attributeName="height" values="10;18;4;10" dur="0.9s" repeatCount="indefinite"/></rect><rect x="820" y="18" width="6" height="14"><animate attributeName="height" values="14;4;18;14" dur="1.4s" repeatCount="indefinite"/></rect><rect x="830" y="18" width="6" height="6"><animate attributeName="height" values="6;16;10;6" dur="1s" repeatCount="indefinite"/></rect></g>
+      <text x="870" y="32" text-anchor="end" font-size="11" fill="#475569" font-family="ui-monospace,Menlo,Consolas,monospace">U1</text>
+    </g>
+    <!-- 2 -->
+    <g transform="translate(56 118)">
+      <rect width="888" height="54" rx="6" fill="url(#unit)" stroke="#2a3a63"/>
+      <use href="#screw" x="-21" y="27"/><use href="#screw" x="909" y="27"/>
+      <circle cx="22" cy="27" r="5" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="1.3s" repeatCount="indefinite"/></circle>
+      <circle cx="38" cy="27" r="5" fill="#a78bfa"><animate attributeName="opacity" values="0.3;1;0.3" dur="0.5s" repeatCount="indefinite"/></circle>
+      <text x="62" y="25" font-size="17" font-weight="700" fill="#f1f5f9">Crypto VPS Directory</text>
+      <text x="62" y="43" font-size="13" fill="#94a3b8">A directory of VPS &amp; hosting providers that accept crypto</text>
+      <rect x="690" y="16" width="92" height="22" rx="11" fill="#3178c6" fill-opacity="0.18" stroke="#3178c6"/>
+      <text x="736" y="32" text-anchor="middle" font-size="12" fill="#93c5fd" font-family="ui-monospace,Menlo,Consolas,monospace">TypeScript</text>
+      <g fill="#22d3ee"><rect x="800" y="18" width="6" height="12"><animate attributeName="height" values="12;18;4;12" dur="1.1s" repeatCount="indefinite"/></rect><rect x="810" y="18" width="6" height="16"><animate attributeName="height" values="16;6;12;16" dur="1.3s" repeatCount="indefinite"/></rect><rect x="820" y="18" width="6" height="6"><animate attributeName="height" values="6;14;18;6" dur="0.8s" repeatCount="indefinite"/></rect><rect x="830" y="18" width="6" height="14"><animate attributeName="height" values="14;8;4;14" dur="1.5s" repeatCount="indefinite"/></rect></g>
+      <text x="870" y="32" text-anchor="end" font-size="11" fill="#475569" font-family="ui-monospace,Menlo,Consolas,monospace">U2</text>
+    </g>
+    <!-- 3 -->
+    <g transform="translate(56 180)">
+      <rect width="888" height="54" rx="6" fill="url(#unit)" stroke="#2a3a63"/>
+      <use href="#screw" x="-21" y="27"/><use href="#screw" x="909" y="27"/>
+      <circle cx="22" cy="27" r="5" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="0.9s" repeatCount="indefinite"/></circle>
+      <circle cx="38" cy="27" r="5" fill="#f472b6"><animate attributeName="opacity" values="0.3;1;0.3" dur="0.6s" repeatCount="indefinite"/></circle>
+      <text x="62" y="25" font-size="17" font-weight="700" fill="#f1f5f9">WispBuddy</text>
+      <text x="62" y="43" font-size="13" fill="#94a3b8">An AI assistant that gets everyday work done</text>
+      <rect x="690" y="16" width="92" height="22" rx="11" fill="#f7df1e" fill-opacity="0.12" stroke="#caa500"/>
+      <text x="736" y="32" text-anchor="middle" font-size="12" fill="#fde68a" font-family="ui-monospace,Menlo,Consolas,monospace">JavaScript</text>
+      <g fill="#f472b6"><rect x="800" y="18" width="6" height="16"><animate attributeName="height" values="16;4;12;16" dur="1s" repeatCount="indefinite"/></rect><rect x="810" y="18" width="6" height="8"><animate attributeName="height" values="8;18;14;8" dur="1.2s" repeatCount="indefinite"/></rect><rect x="820" y="18" width="6" height="12"><animate attributeName="height" values="12;6;18;12" dur="0.7s" repeatCount="indefinite"/></rect><rect x="830" y="18" width="6" height="18"><animate attributeName="height" values="18;10;6;18" dur="1.3s" repeatCount="indefinite"/></rect></g>
+      <text x="870" y="32" text-anchor="end" font-size="11" fill="#475569" font-family="ui-monospace,Menlo,Consolas,monospace">U3</text>
+    </g>
+    <!-- 4 -->
+    <g transform="translate(56 242)">
+      <rect width="888" height="54" rx="6" fill="url(#unit)" stroke="#2a3a63"/>
+      <use href="#screw" x="-21" y="27"/><use href="#screw" x="909" y="27"/>
+      <circle cx="22" cy="27" r="5" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/></circle>
+      <circle cx="38" cy="27" r="5" fill="#fbbf24"><animate attributeName="opacity" values="0.3;1;0.3" dur="0.8s" repeatCount="indefinite"/></circle>
+      <text x="62" y="25" font-size="17" font-weight="700" fill="#f1f5f9">Hetzner Abuse Manager</text>
+      <text x="62" y="43" font-size="13" fill="#94a3b8">Automates abuse-report handling for cloud servers</text>
+      <rect x="690" y="16" width="92" height="22" rx="11" fill="#3776ab" fill-opacity="0.18" stroke="#4b8bbe"/>
+      <text x="736" y="32" text-anchor="middle" font-size="12" fill="#bfdbfe" font-family="ui-monospace,Menlo,Consolas,monospace">Python</text>
+      <g fill="#fbbf24"><rect x="800" y="18" width="6" height="8"><animate attributeName="height" values="8;16;12;8" dur="1.4s" repeatCount="indefinite"/></rect><rect x="810" y="18" width="6" height="14"><animate attributeName="height" values="14;4;18;14" dur="0.9s" repeatCount="indefinite"/></rect><rect x="820" y="18" width="6" height="18"><animate attributeName="height" values="18;12;6;18" dur="1.1s" repeatCount="indefinite"/></rect><rect x="830" y="18" width="6" height="10"><animate attributeName="height" values="10;18;8;10" dur="1.2s" repeatCount="indefinite"/></rect></g>
+      <text x="870" y="32" text-anchor="end" font-size="11" fill="#475569" font-family="ui-monospace,Menlo,Consolas,monospace">U4</text>
+    </g>
+    <!-- 5 -->
+    <g transform="translate(56 304)">
+      <rect width="888" height="54" rx="6" fill="url(#unit)" stroke="#2a3a63"/>
+      <use href="#screw" x="-21" y="27"/><use href="#screw" x="909" y="27"/>
+      <circle cx="22" cy="27" r="5" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite"/></circle>
+      <circle cx="38" cy="27" r="5" fill="#22d3ee"><animate attributeName="opacity" values="0.3;1;0.3" dur="0.9s" repeatCount="indefinite"/></circle>
+      <text x="62" y="25" font-size="17" font-weight="700" fill="#f1f5f9">ACECR Mini LMS</text>
+      <text x="62" y="43" font-size="13" fill="#94a3b8">Learning platform for offline courses at ACECR, Sharif University branch</text>
+      <rect x="690" y="16" width="92" height="22" rx="11" fill="#f7df1e" fill-opacity="0.12" stroke="#caa500"/>
+      <text x="736" y="32" text-anchor="middle" font-size="12" fill="#fde68a" font-family="ui-monospace,Menlo,Consolas,monospace">JavaScript</text>
+      <g fill="#22d3ee"><rect x="800" y="18" width="6" height="14"><animate attributeName="height" values="14;6;18;14" dur="1.3s" repeatCount="indefinite"/></rect><rect x="810" y="18" width="6" height="6"><animate attributeName="height" values="6;14;10;6" dur="1s" repeatCount="indefinite"/></rect><rect x="820" y="18" width="6" height="16"><animate attributeName="height" values="16;8;4;16" dur="1.2s" repeatCount="indefinite"/></rect><rect x="830" y="18" width="6" height="12"><animate attributeName="height" values="12;18;6;12" dur="0.8s" repeatCount="indefinite"/></rect></g>
+      <text x="870" y="32" text-anchor="end" font-size="11" fill="#475569" font-family="ui-monospace,Menlo,Consolas,monospace">U5</text>
+    </g>
+    <!-- 6 -->
+    <g transform="translate(56 366)">
+      <rect width="888" height="54" rx="6" fill="url(#unit)" stroke="#2a3a63"/>
+      <use href="#screw" x="-21" y="27"/><use href="#screw" x="909" y="27"/>
+      <circle cx="22" cy="27" r="5" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="1s" repeatCount="indefinite"/></circle>
+      <circle cx="38" cy="27" r="5" fill="#a78bfa"><animate attributeName="opacity" values="0.3;1;0.3" dur="0.65s" repeatCount="indefinite"/></circle>
+      <text x="62" y="25" font-size="17" font-weight="700" fill="#f1f5f9">English Exams</text>
+      <text x="62" y="43" font-size="13" fill="#94a3b8">Online English exam platform — practice, test, score</text>
+      <rect x="690" y="16" width="92" height="22" rx="11" fill="#3178c6" fill-opacity="0.18" stroke="#3178c6"/>
+      <text x="736" y="32" text-anchor="middle" font-size="12" fill="#93c5fd" font-family="ui-monospace,Menlo,Consolas,monospace">TypeScript</text>
+      <g fill="#a78bfa"><rect x="800" y="18" width="6" height="10"><animate attributeName="height" values="10;18;6;10" dur="1.1s" repeatCount="indefinite"/></rect><rect x="810" y="18" width="6" height="18"><animate attributeName="height" values="18;8;14;18" dur="1.4s" repeatCount="indefinite"/></rect><rect x="820" y="18" width="6" height="8"><animate attributeName="height" values="8;16;4;8" dur="0.9s" repeatCount="indefinite"/></rect><rect x="830" y="18" width="6" height="14"><animate attributeName="height" values="14;6;18;14" dur="1.2s" repeatCount="indefinite"/></rect></g>
+      <text x="870" y="32" text-anchor="end" font-size="11" fill="#475569" font-family="ui-monospace,Menlo,Consolas,monospace">U6</text>
+    </g>
+  </g>
+</svg>

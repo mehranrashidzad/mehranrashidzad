@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Main project: 0xcloud.io — VPS and GPU infrastructure">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f22"/>
+      <stop offset="1" stop-color="#1a1040"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.4 0;0.4 0;-0.4 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="0.7" stop-color="#a3e635"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1000" height="320" rx="18"/></clipPath>
+    <g id="fan">
+      <circle r="38" fill="#0a0f1e" stroke="#334155" stroke-width="2"/>
+      <g fill="#475569">
+        <path d="M0 0 C 6 -14, 22 -28, 4 -34 C -6 -24, -4 -10, 0 0Z"/>
+        <path d="M0 0 C 6 -14, 22 -28, 4 -34 C -6 -24, -4 -10, 0 0Z" transform="rotate(72)"/>
+        <path d="M0 0 C 6 -14, 22 -28, 4 -34 C -6 -24, -4 -10, 0 0Z" transform="rotate(144)"/>
+        <path d="M0 0 C 6 -14, 22 -28, 4 -34 C -6 -24, -4 -10, 0 0Z" transform="rotate(216)"/>
+        <path d="M0 0 C 6 -14, 22 -28, 4 -34 C -6 -24, -4 -10, 0 0Z" transform="rotate(288)"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.9s" repeatCount="indefinite"/>
+      </g>
+      <circle r="8" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1000" height="320" fill="url(#bg)"/>
+    <circle cx="760" cy="150" r="230" fill="url(#glow)"/>
+
+    <!-- left copy -->
+    <g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+      <rect x="48" y="40" width="148" height="28" rx="14" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6"/>
+      <text x="122" y="59" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" fill="#f9a8d4" letter-spacing="1.5">★ MAIN PROJECT</text>
+      <text x="46" y="134" font-size="62" font-weight="800" fill="url(#brand)" letter-spacing="-1.5">0xcloud.io</text>
+      <text x="48" y="172" font-size="21" fill="#e2e8f0">VPS &amp; GPU infrastructure, built to be relied on.</text>
+
+      <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" text-anchor="middle">
+        <rect x="48" y="196" width="72" height="26" rx="13" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee"/><text x="84" y="214" fill="#a5f3fc">VPS</text>
+        <rect x="130" y="196" width="104" height="26" rx="13" fill="#a3e635" fill-opacity="0.1" stroke="#84cc16"/><text x="182" y="214" fill="#d9f99d">GPU servers</text>
+        <rect x="244" y="196" width="104" height="26" rx="13" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa"/><text x="296" y="214" fill="#ddd6fe">Cloud infra</text>
+      </g>
+
+      <g transform="translate(48 246)">
+        <rect width="196" height="42" rx="21" fill="url(#border)"/>
+        <rect x="2" y="2" width="192" height="38" rx="19" fill="#0b0f22"/>
+        <text x="98" y="27" text-anchor="middle" font-size="16" font-weight="700" fill="#f1f5f9">Visit 0xcloud.io <tspan fill="#22d3ee">→</tspan>
+          <animate attributeName="x" values="98;102;98" dur="1.4s" repeatCount="indefinite"/></text>
+      </g>
+    </g>
+
+    <!-- GPU board -->
+    <g transform="translate(560 40)">
+      <rect width="400" height="150" rx="14" fill="#111827" stroke="#334155" stroke-width="2"/>
+      <rect x="0" y="0" width="400" height="10" rx="5" fill="url(#border)" opacity="0.9"/>
+      <use href="#fan" x="110" y="80"/>
+      <use href="#fan" x="290" y="80"/>
+      <rect x="182" y="58" width="36" height="44" rx="4" fill="#0a0f1e" stroke="#475569"/>
+      <text x="200" y="85" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" fill="#a78bfa">0x</text>
+      <g fill="#fbbf24"><rect x="40" y="150" width="320" height="10" rx="2" fill="#a16207"/>
+        <rect x="48" y="150" width="6" height="10"/><rect x="62" y="150" width="6" height="10"/><rect x="76" y="150" width="6" height="10"/><rect x="90" y="150" width="6" height="10"/><rect x="104" y="150" width="6" height="10"/><rect x="118" y="150" width="6" height="10"/><rect x="132" y="150" width="6" height="10"/><rect x="146" y="150" width="6" height="10"/><rect x="250" y="150" width="6" height="10"/><rect x="264" y="150" width="6" height="10"/><rect x="278" y="150" width="6" height="10"/><rect x="292" y="150" width="6" height="10"/><rect x="306" y="150" width="6" height="10"/><rect x="320" y="150" width="6" height="10"/><rect x="334" y="150" width="6" height="10"/></g>
+      <circle cx="376" cy="132" r="4" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="0.8s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- utilisation monitor -->
+    <g transform="translate(560 200)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12">
+      <text x="0" y="12" fill="#64748b">$ watch cluster-status</text>
+      <text x="0" y="38" fill="#94a3b8">gpu-0</text>
+      <rect x="56" y="28" width="300" height="12" rx="6" fill="#1e293b"/>
+      <rect x="56" y="28" width="240" height="12" rx="6" fill="url(#bar)"><animate attributeName="width" values="240;290;210;270;240" dur="4s" repeatCount="indefinite"/></rect>
+      <text x="0" y="62" fill="#94a3b8">gpu-1</text>
+      <rect x="56" y="52" width="300" height="12" rx="6" fill="#1e293b"/>
+      <rect x="56" y="52" width="200" height="12" rx="6" fill="url(#bar)"><animate attributeName="width" values="200;260;290;230;200" dur="5s" repeatCount="indefinite"/></rect>
+      <text x="0" y="86" fill="#94a3b8">vps-*</text>
+      <rect x="56" y="76" width="300" height="12" rx="6" fill="#1e293b"/>
+      <rect x="56" y="76" width="150" height="12" rx="6" fill="url(#bar)"><animate attributeName="width" values="150;190;130;170;150" dur="3.5s" repeatCount="indefinite"/></rect>
+      <circle cx="376" cy="58" r="5" fill="#22c55e"><animate attributeName="opacity" values="1;0.35;1" dur="1.5s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="318" rx="18" fill="none" stroke="url(#border)" stroke-width="2" stroke-opacity="0.7"/>
+</svg>
